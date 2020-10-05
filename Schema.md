@@ -42,3 +42,11 @@
 |  id | integer  | primary key, not null  |
 | userId  | integer  | not null, foreign key  |
 | issueId  | integer  | not null, foreign key  |
+
+## FollowTable
+
+| column name  | data type  | details  |
+|:-:|:-:|:-:|
+|  id | integer  | primary key, not null  |
+| followingId  | integer  | not null, foreign key  |
+| followedId  | integer  | not null, foreign key  |
