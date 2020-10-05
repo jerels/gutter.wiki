@@ -32,3 +32,13 @@
 | summary  | string  | nullable  |
 | publishingDate  | date  | not null  |
 | characterAppearances  | string  | nullable  |
+
+# Join Tables
+
+## UserIssue
+
+| column name  | data type  | details  |
+|:-:|:-:|:-:|
+|  id | integer  | primary key, not null  |
+| userId  | integer  | not null, foreign key  |
+| issueId  | integer  | not null, foreign key  |
