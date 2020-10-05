@@ -1,4 +1,4 @@
-# User
+## User
 
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
@@ -7,7 +7,7 @@
 | email  | string  | not null, unique  |
 | hashedPassword  | binary  | not null  |
 
-# Review
+## Review
 
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
@@ -17,7 +17,7 @@
 | userId  | integer  | not null, foreign key  |
 | issueId  | integer  | not null, foreign key  |
 
-# Issue
+## Issue
 
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
@@ -33,9 +33,9 @@
 | publishingDate  | date  | not null  |
 | characterAppearances  | string  | nullable  |
 
-# Join Tables
+## Join Tables
 
-## UserIssue
+### UserIssue
 
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
@@ -43,7 +43,7 @@
 | userId  | integer  | not null, foreign key  |
 | issueId  | integer  | not null, foreign key  |
 
-## FollowTable
+### FollowTable
 
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
