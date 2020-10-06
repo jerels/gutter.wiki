@@ -22,16 +22,8 @@
 | column name  | data type  | details  |
 |:-:|:-:|:-:|
 |  id | integer  | primary key, not null  |
-| title  | string  | not null  |
-| cover  | string  | not null  |
-| issueNumber  | integer  | not null  |
-| volume  | integer  | nullable  |
-| creatorCredits  | string  | not null  |
 | comicVineId  | integer  | not null, unique  |
-| description  | string  | nullable  |
-| summary  | string  | nullable  |
-| publishingDate  | date  | not null  |
-| characterAppearances  | string  | nullable  |
+
 
 ## Join Tables
 
