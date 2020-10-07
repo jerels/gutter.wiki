@@ -34,7 +34,7 @@
                       },
                    3: {
                       id: 3,
-                      title: "Alan Moore's gonna Alan Moore",
+                      content: "Alan Moore's gonna Alan Moore",
                       userId: 1,
                       issueId: 30
                       }
